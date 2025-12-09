@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "title": "Discover",
+      "description": "audit, benchmarks, voice workshop",
+      "duration": "Week 1",
+      "icon": "🔍"
+    },
+    {
+      "title": "Deploy",
+      "description": "calendar, creatives, automations live",
+      "duration": "Week 2",
+      "icon": "⚡"
+    },
+    {
+      "title": "Dominate",
+      "description": "weekly data loops, A/B tests, scaling",
+      "duration": "Ongoing",
+      "icon": "👑"
+    }
+  ]
+}

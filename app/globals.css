@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-bg-dark text-text-light font-inter overflow-x-hidden;
+  }
+  
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply backdrop-blur-md bg-white/5 border border-white/10 rounded-lg;
+  }
+  
+  .glass-card-hover {
+    @apply glass-card hover:border-accent-cyan/30 hover:shadow-lg hover:shadow-accent-cyan/20 transition-all duration-300;
+  }
+  
+  .btn-primary {
+    @apply bg-accent-cyan text-bg-dark px-6 py-3 rounded-full font-semibold hover:bg-accent-cyan/90 transition-colors duration-300;
+  }
+  
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24;
+  }
+  
+  .parallax-layer {
+    will-change: transform;
+  }
+}
+
+@layer utilities {
+  .no-parallax .parallax-layer {
+    transform: none !important;
+  }
+  
+  .snap-x-mandatory {
+    scroll-snap-type: x mandatory;
+  }
+  
+  .snap-center {
+    scroll-snap-align: center;
+  }
+}

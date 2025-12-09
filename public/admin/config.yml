@@ -1,0 +1,99 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "portfolio"
+    label: "Portfolio Content"
+    files:
+      - name: "hero"
+        label: "Hero Section"
+        file: "content/hero.json"
+        fields:
+          - { name: "title", label: "Main Title", widget: "string", default: "I turn scrolls into sales." }
+          - { name: "subtitle", label: "Subtitle", widget: "text", default: "Olukoju BestChoice | Social Media Strategist | Mass-Comm BSc | 9 Brands, 1 Calendar" }
+          - { name: "ctaText", label: "CTA Button Text", widget: "string", default: "Let's talk growth →" }
+          
+      - name: "about"
+        label: "About Section"
+        file: "content/about.json"
+        fields:
+          - { name: "heading", label: "Section Heading", widget: "string", default: "Clarity, creativity, consistency—on every feed." }
+          - { name: "description", label: "Description", widget: "text", default: "I build social machines that run while you sleep… stay focused on the bigger picture." }
+          - { name: "profileImage", label: "Profile Image", widget: "image" }
+          
+      - name: "competencies"
+        label: "Core Competencies"
+        file: "content/competencies.json"
+        fields:
+          - name: "competencies"
+            label: "Competencies"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "description", label: "Description", widget: "text" }
+              
+      - name: "results"
+        label: "Selected Results"
+        file: "content/results.json"
+        fields:
+          - name: "results"
+            label: "Results"
+            widget: "list"
+            fields:
+              - { name: "number", label: "Number", widget: "number" }
+              - { name: "label", label: "Label", widget: "string" }
+              - { name: "suffix", label: "Suffix", widget: "string", required: false }
+              
+      - name: "testimonial"
+        label: "Testimonial"
+        file: "content/testimonial.json"
+        fields:
+          - { name: "quote", label: "Quote", widget: "text" }
+          - { name: "author", label: "Author", widget: "string" }
+          - { name: "role", label: "Role", widget: "string" }
+          
+      - name: "services"
+        label: "Services"
+        file: "content/services.json"
+        fields:
+          - name: "services"
+            label: "Services"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "description", label: "Description", widget: "text" }
+              - { name: "icon", label: "Icon (emoji)", widget: "string" }
+              
+      - name: "process"
+        label: "Process Steps"
+        file: "content/process.json"
+        fields:
+          - name: "steps"
+            label: "Process Steps"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "description", label: "Description", widget: "string" }
+              - { name: "duration", label: "Duration", widget: "string" }
+              - { name: "icon", label: "Icon (emoji)", widget: "string" }
+              
+      - name: "contact"
+        label: "Contact Section"
+        file: "content/contact.json"
+        fields:
+          - { name: "heading", label: "Section Heading", widget: "string", default: "Ready to hand over the hashtags?" }
+          - { name: "subheading", label: "Subheading", widget: "text", default: "Book a free 20-minute strategy call… even if we never work together." }
+          - { name: "submitButtonText", label: "Submit Button Text", widget: "string", default: "Book Strategy Call" }
+          
+      - name: "footer"
+        label: "Footer"
+        file: "content/footer.json"
+        fields:
+          - { name: "tagline", label: "Tagline", widget: "text", default: "Clarity-driven socials for beauty, food, real-estate & personal brands." }
+          - { name: "phone", label: "Phone Number", widget: "string", default: "+234 811 775 6100" }
+          - { name: "email", label: "Email", widget: "string", default: "sunshinesocialss@gmail.com" }
+          - { name: "instagram", label: "Instagram", widget: "string", default: "@thesunshinesocials" }

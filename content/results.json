@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "number": 9,
+      "label": "active accounts managed end-to-end",
+      "suffix": ""
+    },
+    {
+      "number": 47,
+      "label": "average increase in qualified reach (last 6 mo)",
+      "suffix": "%"
+    },
+    {
+      "number": 3.2,
+      "label": "ROAS across paid campaigns",
+      "suffix": "×"
+    },
+    {
+      "number": 0,
+      "label": "missed launch days in 24 months",
+      "suffix": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "services": [
+    {
+      "title": "Done-For-You Management",
+      "description": "Complete social media management from strategy to execution",
+      "icon": "🎯"
+    },
+    {
+      "title": "Launch Campaigns",
+      "description": "Strategic campaign planning and execution for product launches",
+      "icon": "🚀"
+    },
+    {
+      "title": "Content Sprints",
+      "description": "Intensive content creation and planning sessions",
+      "icon": "⚡"
+    },
+    {
+      "title": "Ad Audit & Optimisation",
+      "description": "Comprehensive analysis and improvement of existing campaigns",
+      "icon": "📊"
+    }
+  ]
+}
